@@ -32,12 +32,15 @@ a \code{mts} object with 4 variables:
 \item \code{fraw} the forecast of the transformed series.
 \item \code{efraw} the standard deviation of the forecast of the transformed series.
 }
-
-if (rjd3jars::check_java_version(silent = TRUE)) {
-\donttest{
-    regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
-    }
 }
 \description{
 Forecasts with RegARIMA
+}
+\examples{
+if (rjd3jars::check_java_version(silent = TRUE)) {
+    \donttest{
+    regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
+    }
+}
+
 }
