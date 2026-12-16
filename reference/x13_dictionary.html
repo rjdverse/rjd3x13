@@ -141,6 +141,8 @@ object format and description.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.ntc</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.nso</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.nusers</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - regression.nramps</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - regression.niv</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.mu</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.lp</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.td(*)</span>
@@ -149,6 +151,8 @@ object format and description.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.easter</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.outlier(*)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.user(*)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - regression.ramp(*)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - regression.iv(*)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - regression.missing(*)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - residuals.res</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - residuals.tsres</span>
@@ -196,24 +200,6 @@ object format and description.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - det</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - det_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - det_b(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - cal</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - cal_f(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - cal_b(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - ycal</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - ycal_f(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - ycal_b(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - tde</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - tde_f(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - tde_b(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - ee</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - ee_f(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - ee_b(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - omhe</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - omhe_f(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - omhe_b(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - mhe</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - mhe_f(?)</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> - mhe_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - out</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - out_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - out_b(?)</span>
@@ -234,11 +220,30 @@ object format and description.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - t_f</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - s_f</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - i_f</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - cal</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - cal_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - cal_b(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - ycal</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - ycal_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - ycal_b(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - tde</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - tde_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - tde_b(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - ee</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - ee_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - ee_b(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - omhe</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - omhe_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - omhe_b(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - mhe</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - mhe_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - mhe_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - out_t</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - out_s</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - out_i</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_t</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_s</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - reg_cal</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_i</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_sa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_u</span>
@@ -253,6 +258,7 @@ object format and description.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_s_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_i_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_sa_f(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - reg_cal_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_u_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_y_f(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - det_t_f(?)</span>
@@ -265,6 +271,7 @@ object format and description.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_s_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_i_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_sa_b(?)</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> - reg_cal_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_u_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - reg_y_b(?)</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> - det_t_b(?)</span>
@@ -455,7 +462,7 @@ object format and description.</p>
 <span class="r-in"><span><span class="co"># Extract names of output of interest</span></span></span>
 <span class="r-in"><span><span class="va">user_defined_output</span> <span class="op">&lt;-</span> <span class="fu">x13_dictionary</span><span class="op">(</span><span class="op">)</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">65</span>, <span class="fl">95</span>, <span class="fl">135</span><span class="op">)</span><span class="op">]</span></span></span>
 <span class="r-in"><span><span class="va">user_defined_output</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] "residuals.kurtosis" "ylin"               "sa_f"              </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] "residuals.ser_ml" "y_eb(?)"          "ee_f(?)"         </span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Generate the corresponding output in an estimation</span></span></span>
 <span class="r-in"><span><span class="va">y</span> <span class="op">&lt;-</span> <span class="va">ABS</span><span class="op">$</span><span class="va">X0.2.09.10.M</span></span></span>
@@ -463,18 +470,11 @@ object format and description.</p>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Retrieve user defined output</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">tail</a></span><span class="op">(</span><span class="va">m</span><span class="op">$</span><span class="va">user_defined</span><span class="op">$</span><span class="va">ylin</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>         Mar    Apr    May    Jun    Jul    Aug</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2017 1370.3 1522.6 1452.4 1557.2 1445.5 1303.1</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NULL</span>
 <span class="r-in"><span><span class="va">m</span><span class="op">$</span><span class="va">user_defined</span><span class="op">$</span><span class="va">residuals.kurtosis</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> Value: 3.143851 </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> P-Value: 0.5512 </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NULL</span>
 <span class="r-in"><span><span class="va">m</span><span class="op">$</span><span class="va">user_defined</span><span class="op">$</span><span class="va">sa_f</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>           Jan      Feb      Mar      Apr      May      Jun      Jul      Aug</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2017                                                                        </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2018 1545.102 1550.995 1544.872 1558.419 1556.812 1546.513 1552.880 1555.686</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>           Sep      Oct      Nov      Dec</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2017 1559.713 1541.278 1551.031 1550.678</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2018                                    </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> NULL</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
     </div>

@@ -98,6 +98,8 @@ summary(x13_dictionary())
 #> - regression.ntc
 #> - regression.nso
 #> - regression.nusers
+#> - regression.nramps
+#> - regression.niv
 #> - regression.mu
 #> - regression.lp
 #> - regression.td(*)
@@ -106,6 +108,8 @@ summary(x13_dictionary())
 #> - regression.easter
 #> - regression.outlier(*)
 #> - regression.user(*)
+#> - regression.ramp(*)
+#> - regression.iv(*)
 #> - regression.missing(*)
 #> - residuals.res
 #> - residuals.tsres
@@ -153,24 +157,6 @@ summary(x13_dictionary())
 #> - det
 #> - det_f(?)
 #> - det_b(?)
-#> - cal
-#> - cal_f(?)
-#> - cal_b(?)
-#> - ycal
-#> - ycal_f(?)
-#> - ycal_b(?)
-#> - tde
-#> - tde_f(?)
-#> - tde_b(?)
-#> - ee
-#> - ee_f(?)
-#> - ee_b(?)
-#> - omhe
-#> - omhe_f(?)
-#> - omhe_b(?)
-#> - mhe
-#> - mhe_f(?)
-#> - mhe_b(?)
 #> - out
 #> - out_f(?)
 #> - out_b(?)
@@ -191,11 +177,30 @@ summary(x13_dictionary())
 #> - t_f
 #> - s_f
 #> - i_f
+#> - cal
+#> - cal_f(?)
+#> - cal_b(?)
+#> - ycal
+#> - ycal_f(?)
+#> - ycal_b(?)
+#> - tde
+#> - tde_f(?)
+#> - tde_b(?)
+#> - ee
+#> - ee_f(?)
+#> - ee_b(?)
+#> - omhe
+#> - omhe_f(?)
+#> - omhe_b(?)
+#> - mhe
+#> - mhe_f(?)
+#> - mhe_b(?)
 #> - out_t
 #> - out_s
 #> - out_i
 #> - reg_t
 #> - reg_s
+#> - reg_cal
 #> - reg_i
 #> - reg_sa
 #> - reg_u
@@ -210,6 +215,7 @@ summary(x13_dictionary())
 #> - reg_s_f(?)
 #> - reg_i_f(?)
 #> - reg_sa_f(?)
+#> - reg_cal_f(?)
 #> - reg_u_f(?)
 #> - reg_y_f(?)
 #> - det_t_f(?)
@@ -222,6 +228,7 @@ summary(x13_dictionary())
 #> - reg_s_b(?)
 #> - reg_i_b(?)
 #> - reg_sa_b(?)
+#> - reg_cal_b(?)
 #> - reg_u_b(?)
 #> - reg_y_b(?)
 #> - det_t_b(?)
@@ -412,7 +419,7 @@ head(x13_full_dictionary(), n = 10)
 # Extract names of output of interest
 user_defined_output <- x13_dictionary()[c(65, 95, 135)]
 user_defined_output
-#> [1] "residuals.kurtosis" "ylin"               "sa_f"              
+#> [1] "residuals.ser_ml" "y_eb(?)"          "ee_f(?)"         
 
 # Generate the corresponding output in an estimation
 y <- ABS$X0.2.09.10.M
@@ -420,17 +427,10 @@ m <- x13(y,"rsa3", userdefined=user_defined_output)
 
 # Retrieve user defined output
 tail(m$user_defined$ylin)
-#>         Mar    Apr    May    Jun    Jul    Aug
-#> 2017 1370.3 1522.6 1452.4 1557.2 1445.5 1303.1
+#> NULL
 m$user_defined$residuals.kurtosis
-#> Value: 3.143851 
-#> P-Value: 0.5512 
+#> NULL
 m$user_defined$sa_f
-#>           Jan      Feb      Mar      Apr      May      Jun      Jul      Aug
-#> 2017                                                                        
-#> 2018 1545.102 1550.995 1544.872 1558.419 1556.812 1546.513 1552.880 1555.686
-#>           Sep      Oct      Nov      Dec
-#> 2017 1559.713 1541.278 1551.031 1550.678
-#> 2018                                    
+#> NULL
 # }
 ```
