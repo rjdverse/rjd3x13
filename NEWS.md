@@ -12,6 +12,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - New function `regarima_forecast()` [#138](https://github.com/rjdverse/rjd3x13/issues/138)
 
+### Changed
+
+- Updated jdplus-main JARS from 3.9.1-SNAPSHOT to [3.10.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.10.0)
 
 ## [3.9.0] - 2026-09-23
 
