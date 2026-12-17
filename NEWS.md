@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [3.10.0] - 2026-12-17
+
 ### Added
 
 - New function `jregarima()` [#136](https://github.com/rjdverse/rjd3x13/issues/136)
@@ -114,7 +116,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 * New JARS related to version [3.1.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.1.0)
 
-[Unreleased]: https://github.com/rjdverse/rjd3x13/compare/v3.9.0...HEAD
+[Unreleased]: https://github.com/rjdverse/rjd3x13/compare/v3.10.0...HEAD
+[3.10.0]: https://github.com/rjdverse/rjd3x13/compare/v3.9.0...v3.10.0
 [3.9.0]: https://github.com/rjdverse/rjd3x13/compare/v3.8.0...v3.9.0
 [3.8.0]: https://github.com/rjdverse/rjd3x13/compare/v3.7.1...v3.8.0
 [3.7.1]: https://github.com/rjdverse/rjd3x13/compare/v3.6.0...v3.7.1
