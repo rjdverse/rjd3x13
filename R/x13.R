@@ -796,9 +796,12 @@ x13_full_dictionary <- function() {
 #'
 #' - `efraw` the standard deviation of the forecast of the transformed series.
 #'
-#' @examplesIf rjd3jars::check_java_version(silent = TRUE)
-#'
-#' regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
+#' @examples
+#' if (rjd3jars::check_java_version(silent = TRUE)) {
+#'     \donttest{
+#'     regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
+#'     }
+#' }
 #'
 #' @importFrom stats deltat frequency time
 #' @export

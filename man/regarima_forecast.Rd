@@ -37,8 +37,10 @@ a \code{mts} object with 4 variables:
 Forecasts with RegARIMA
 }
 \examples{
-\dontshow{if (rjd3jars::check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
+if (rjd3jars::check_java_version(silent = TRUE)) {
+    \donttest{
+    regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
+    }
+}
 
-regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
-\dontshow{\}) # examplesIf}
 }
