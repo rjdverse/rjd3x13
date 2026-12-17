@@ -51,8 +51,11 @@ a `mts` object with 4 variables:
 ## Examples
 
 ``` r
-
-regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
+if (rjd3jars::check_java_version(silent = TRUE)) {
+    # \donttest{
+    regarima_forecast(rjd3toolkit::ABS$X0.2.09.10.M)
+    # }
+}
 #>          forecast     error     fraw      efraw
 #> Sep 2017 1382.275  55.05177 7.231486 0.03977970
 #> Oct 2017 1506.471  59.98476 7.317525 0.03977085

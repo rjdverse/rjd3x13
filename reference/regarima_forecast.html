@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">rjd3x13</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">3.9.0.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">3.10.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -92,8 +92,11 @@ generates a one-year forecast (<code>nf = -1</code>).</p></dd>
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="fu">regarima_forecast</span><span class="op">(</span><span class="fu">rjd3toolkit</span><span class="fu">::</span><span class="va"><a href="https://rjdverse.github.io/rjd3toolkit/reference/ABS.html" class="external-link">ABS</a></span><span class="op">$</span><span class="va">X0.2.09.10.M</span><span class="op">)</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="fu">rjd3jars</span><span class="fu">::</span><span class="fu"><a href="https://rjdverse.github.io/rjd3jars/reference/java-version.html" class="external-link">check_java_version</a></span><span class="op">(</span>silent <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span> <span class="op">{</span></span></span>
+<span class="r-in"><span>    <span class="co"># \donttest{</span></span></span>
+<span class="r-in"><span>    <span class="fu">regarima_forecast</span><span class="op">(</span><span class="fu">rjd3toolkit</span><span class="fu">::</span><span class="va"><a href="https://rjdverse.github.io/rjd3toolkit/reference/ABS.html" class="external-link">ABS</a></span><span class="op">$</span><span class="va">X0.2.09.10.M</span><span class="op">)</span></span></span>
+<span class="r-in"><span>    <span class="co"># }</span></span></span>
+<span class="r-in"><span><span class="op">}</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>          forecast     error     fraw      efraw</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Sep 2017 1382.275  55.05177 7.231486 0.03977970</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Oct 2017 1506.471  59.98476 7.317525 0.03977085</span>
@@ -107,6 +110,7 @@ generates a one-year forecast (<code>nf = -1</code>).</p></dd>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Jun 2018 1537.062  69.89411 7.337628 0.04540230</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Jul 2018 1468.704  67.66441 7.292136 0.04599777</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Aug 2018 1304.531  60.91195 7.173599 0.04661655</span>
+<span class="r-in"><span></span></span>
 </code></pre></div>
     </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
